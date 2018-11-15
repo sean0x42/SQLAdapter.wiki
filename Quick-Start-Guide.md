@@ -1,0 +1,1 @@
+This guide will help you to get started with `SQLAdapter`. For in depth explanations about everything this library has to offer, check out the documentation (coming soon).
