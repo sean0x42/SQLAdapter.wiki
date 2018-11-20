@@ -1,4 +1,4 @@
-This guide will help you to get started with `SQLAdapter`. For in depth explanations about everything this library has to offer, check out the documentation (coming soon). You may also want to check out the [configuration guide](https://github.com/sean0x42/SQLAdapter/wiki/Configuration).
+This guide will help you to get started with `SQLAdapter`. For in depth explanations about everything this library has to offer, check out the documentation (coming soon). 
 
 Throughout this guide, I'll be using the following example model, but you can use any model you like.
 
