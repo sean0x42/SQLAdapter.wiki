@@ -17,7 +17,7 @@ public static void main(String[] args) {
 
 | Function                   | Default            | Version added | Deprecated |
 |----------------------------|--------------------|---------------|------------|
-| `#setVerbosity(Verbosity)` | `Verbosity.SILENT` | 1.0.0         | No         |
+| `setVerbosity(Verbosity)` | `Verbosity.SILENT` | 1.0.0         | No         |
 
 This option configures how much information is printed to stdout (or your configured output stream). If your just playing around with the library, I recommend setting this option to `Verbosity.SQL_ONLY`. 
 
@@ -31,6 +31,18 @@ This option configures how much information is printed to stdout (or your config
 | `setTableNamingConvention(Convention)` | `Convention.SNAKE_CASE` | 1.0.0         | No         |
 
 This option alters how the adapter should infer table names from class names. Note that this is not necessary if you specify table names in annotations.
+
+ * `Convention.SNAKE_CASE`: Table names are written in snake_case.
+ * `Convention.CAMEL_CASE`: Table names are written in CamelCase.
+ * `Convention.KEBAB_CASE`: Table names are written in kebab-case.
+
+## Column Naming Convention
+
+| Function                                | Default                 | Version added | Deprecated |
+|-----------------------------------------|-------------------------|---------------|------------|
+| `setColumnNamingConvention(Convention)` | `Convention.SNAKE_CASE` | 1.0.0         | No         |
+
+This option alters how the adapter should infer column names from field names. Note that this is not necessary if you specify column names in annotations.
 
  * `Convention.SNAKE_CASE`: Table names are written in snake_case.
  * `Convention.CAMEL_CASE`: Table names are written in CamelCase.
